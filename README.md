@@ -172,7 +172,7 @@ Tested on a VPS with 247 products:
 
 ## Pairing With the Frontend
 
-This plugin pairs with [woo-headless-storefront](https://github.com/ehtishamnaveed/woo-headless-storefront) — a React + Vite headless storefront that consumes these endpoints via the [@ehtisham/headless-api-sdk](https://github.com/ehtishamnaveed/Headless-Api-SDK).
+This plugin pairs with [CoCart-API-SDK](https://github.com/ehtishamnaveed/CoCart-API-SDK) — a React + Vite headless storefront that consumes these endpoints via the [@ehtisham/headless-api-sdk](https://github.com/ehtishamnaveed/Headless-Api-SDK).
 
 ## License
 
