@@ -1,0 +1,4 @@
+# WordPress generated files
+*.log
+.DS_Store
+Thumbs.db
