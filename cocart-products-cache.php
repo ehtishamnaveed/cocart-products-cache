@@ -465,3 +465,7 @@ add_action( 'admin_notices', function () {
 register_activation_hook( __FILE__, function () {
 	if ( ! file_exists( CPC_FILE ) ) cpc_full_build();
 } );
+
+if ( is_admin() ) {
+	require_once __DIR__ . '/benchmark.php';
+}
