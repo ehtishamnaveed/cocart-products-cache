@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       CoCart Products Cache
  * Description:       Serves /cocart/v2/products and /cocart/v2/products/{id} from a static JSON file. Zero DB queries per request. Incremental updates — only changed products are rewritten in the cache.
- * Version:           4.1.0
+ * Version:           4.1.1
  * Requires at least: 6.3
  * Requires PHP:      7.4
  * License:           GPL-2.0-or-later
@@ -346,7 +346,7 @@ function cpc_full_build(): void {
 			$formatted = cpc_format_product( $product_id );
 			if ( ! $formatted ) continue;
 
-			fwrite( $handle, ( $first ? '' : ',' ) . wp_json_encode( $formatted, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES ) );
+			fwrite( $handle, ( $first ? '' : ',' ) . wp_json_encode( $formatted, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_PRETTY_PRINT ) );
 			$first = false;
 			clean_post_cache( $product_id );
 		}

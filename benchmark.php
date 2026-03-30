@@ -147,7 +147,7 @@ function cpc_run_benchmark( int $product_count, int $per_page, string $tmp_dir )
 	$t = microtime( true );
 	for ( $page = 1; $page <= $pages; $page++ ) {
 		$chunk = array_slice( $all_products, ( $page - 1 ) * $per_page, $per_page );
-		file_put_contents( $paged_dir . "page-{$page}.json", json_encode( $chunk, $json_flags ) );
+		file_put_contents( $paged_dir . "page-{$page}.json", json_encode( $chunk, $json_flags | JSON_PRETTY_PRINT ) );
 	}
 	$paged_write_ms = round( ( microtime( true ) - $t ) * 1000, 2 );
 
